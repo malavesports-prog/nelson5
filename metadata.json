@@ -1,0 +1,5 @@
+{
+  "name": "Residencias Jafer (BETA) V2",
+  "description": "A web application to manage the booking and status of 15 hotel rooms, designed to be integrated with a Google Sheets backend.",
+  "requestFramePermissions": []
+}
